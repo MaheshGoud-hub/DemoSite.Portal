@@ -1,0 +1,327 @@
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\DemoSite.Portal.dll.config
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\DemoSite.Portal.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\DemoSite.Portal.pdb
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\csc.exe
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\csc.exe.config
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\csc.rsp
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\csi.exe
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\csi.exe.config
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\csi.rsp
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.Managed.Core.targets
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.AppContext.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Collections.Immutable.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Console.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Globalization.Calendars.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.IO.Compression.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.IO.FileSystem.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Net.Http.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Net.Sockets.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Reflection.Metadata.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.ValueTuple.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Xml.XmlDocument.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Xml.XPath.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\vbc.exe
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\vbc.exe.config
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\vbc.rsp
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\VBCSCompiler.exe
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\VBCSCompiler.exe.config
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\AjaxControlToolkit.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\BouncyCastle.Cryptography.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ClosedXML.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ClosedXML.Parser.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\DocumentFormat.OpenXml.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\DocumentFormat.OpenXml.Framework.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\DropDownCheckBoxes.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\EPPlus.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\EPPlus.Interfaces.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\EPPlus.System.Drawing.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ExcelDataReader.DataSet.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ExcelDataReader.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ExcelNumberFormat.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\Ionic.Zip.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\itextsharp.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\Microsoft.Bcl.HashCode.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\Microsoft.IO.RecyclableMemoryStream.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\Newtonsoft.Json.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\QRCoder.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\RBush.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\RestSharp.Net2.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\SixLabors.Fonts.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.Buffers.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.ComponentModel.Annotations.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.Drawing.Common.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.Memory.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.Numerics.Vectors.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\BouncyCastle.Cryptography.xml
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ClosedXML.pdb
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ClosedXML.xml
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ClosedXML.Parser.xml
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\DocumentFormat.OpenXml.xml
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\DocumentFormat.OpenXml.Framework.xml
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\EPPlus.xml
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ExcelDataReader.pdb
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ExcelDataReader.xml
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ExcelDataReader.DataSet.pdb
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ExcelDataReader.DataSet.xml
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ExcelNumberFormat.xml
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\itextsharp.xml
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\Microsoft.Bcl.HashCode.xml
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\Microsoft.IO.RecyclableMemoryStream.xml
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\Newtonsoft.Json.xml
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\RBush.xml
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\SixLabors.Fonts.xml
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.Buffers.xml
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.Drawing.Common.pdb
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.Drawing.Common.xml
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.Memory.xml
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.Numerics.Vectors.xml
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\obj\Debug\DemoSite.Portal.csproj.AssemblyReference.cache
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\obj\Debug\DemoSite.Portal.csproj.CoreCompileInputs.cache
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\obj\Debug\DemoSite.Portal.csproj.CopyComplete
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\obj\Debug\DemoSite.Portal.dll
+D:\GitProjects\DemoSite.Portal\DemoSite.Portal\obj\Debug\DemoSite.Portal.pdb
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\DemoSite.Portal.dll.config
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\DemoSite.Portal.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\DemoSite.Portal.pdb
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\csc.exe
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\csc.exe.config
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\csc.rsp
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\csi.exe
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\csi.exe.config
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\csi.rsp
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.Managed.Core.targets
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.AppContext.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Collections.Immutable.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Console.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Globalization.Calendars.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.IO.Compression.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.IO.FileSystem.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Net.Http.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Net.Sockets.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Reflection.Metadata.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.ValueTuple.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Xml.XmlDocument.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Xml.XPath.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\vbc.exe
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\vbc.exe.config
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\vbc.rsp
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\VBCSCompiler.exe
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\roslyn\VBCSCompiler.exe.config
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\AjaxControlToolkit.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\BouncyCastle.Cryptography.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ClosedXML.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ClosedXML.Parser.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\DocumentFormat.OpenXml.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\DocumentFormat.OpenXml.Framework.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\DropDownCheckBoxes.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\EPPlus.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\EPPlus.Interfaces.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\EPPlus.System.Drawing.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ExcelDataReader.DataSet.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ExcelDataReader.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ExcelNumberFormat.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\Ionic.Zip.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\itextsharp.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\Microsoft.Bcl.HashCode.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\Microsoft.IO.RecyclableMemoryStream.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\Newtonsoft.Json.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\QRCoder.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\RBush.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\RestSharp.Net2.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\SixLabors.Fonts.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.Buffers.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.ComponentModel.Annotations.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.Drawing.Common.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.Memory.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.Numerics.Vectors.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\BouncyCastle.Cryptography.xml
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ClosedXML.pdb
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ClosedXML.xml
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ClosedXML.Parser.xml
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\DocumentFormat.OpenXml.xml
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\DocumentFormat.OpenXml.Framework.xml
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\EPPlus.xml
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ExcelDataReader.pdb
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ExcelDataReader.xml
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ExcelDataReader.DataSet.pdb
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ExcelDataReader.DataSet.xml
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\ExcelNumberFormat.xml
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\itextsharp.xml
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\Microsoft.Bcl.HashCode.xml
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\Microsoft.IO.RecyclableMemoryStream.xml
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\Newtonsoft.Json.xml
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\RBush.xml
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\SixLabors.Fonts.xml
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.Buffers.xml
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.Drawing.Common.pdb
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.Drawing.Common.xml
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.Memory.xml
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.Numerics.Vectors.xml
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\obj\Debug\DemoSite.Portal.csproj.AssemblyReference.cache
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\obj\Debug\DemoSite.Portal.csproj.CoreCompileInputs.cache
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\obj\Debug\DemoSite.Portal.csproj.CopyComplete
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\obj\Debug\DemoSite.Portal.dll
+C:\GitProjects\DemoSite.Portal\DemoSite.Portal\obj\Debug\DemoSite.Portal.pdb
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\DemoSite.Portal.dll.config
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\DemoSite.Portal.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\DemoSite.Portal.pdb
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\csc.exe
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\csc.exe.config
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\csc.rsp
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\csi.exe
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\csi.exe.config
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\csi.rsp
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.AppContext.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Collections.Immutable.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Console.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Globalization.Calendars.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.IO.Compression.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.IO.FileSystem.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Net.Http.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Net.Sockets.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Reflection.Metadata.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.ValueTuple.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Xml.XPath.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\vbc.exe
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\vbc.exe.config
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\vbc.rsp
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\VBCSCompiler.exe
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\roslyn\VBCSCompiler.exe.config
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\AjaxControlToolkit.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\BouncyCastle.Cryptography.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\ClosedXML.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\ClosedXML.Parser.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\DocumentFormat.OpenXml.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\DocumentFormat.OpenXml.Framework.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\DropDownCheckBoxes.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\EPPlus.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\EPPlus.Interfaces.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\EPPlus.System.Drawing.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\ExcelDataReader.DataSet.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\ExcelDataReader.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\ExcelNumberFormat.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\Ionic.Zip.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\itextsharp.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\Microsoft.Bcl.HashCode.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\Microsoft.IO.RecyclableMemoryStream.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\Newtonsoft.Json.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\QRCoder.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\RBush.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\RestSharp.Net2.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\SixLabors.Fonts.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\System.Buffers.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\System.ComponentModel.Annotations.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\System.Drawing.Common.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\System.Memory.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\System.Numerics.Vectors.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\BouncyCastle.Cryptography.xml
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\ClosedXML.pdb
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\ClosedXML.xml
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\ClosedXML.Parser.xml
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\DocumentFormat.OpenXml.xml
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\DocumentFormat.OpenXml.Framework.xml
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\EPPlus.xml
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\ExcelDataReader.pdb
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\ExcelDataReader.xml
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\ExcelDataReader.DataSet.pdb
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\ExcelDataReader.DataSet.xml
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\ExcelNumberFormat.xml
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\itextsharp.xml
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\Microsoft.Bcl.HashCode.xml
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\Microsoft.IO.RecyclableMemoryStream.xml
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\Newtonsoft.Json.xml
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\RBush.xml
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\SixLabors.Fonts.xml
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\System.Buffers.xml
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\System.Drawing.Common.pdb
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\System.Drawing.Common.xml
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\System.Memory.xml
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\System.Numerics.Vectors.xml
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\obj\Debug\DemoSite.Portal.csproj.AssemblyReference.cache
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\obj\Debug\DemoSite.Portal.csproj.CoreCompileInputs.cache
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\obj\Debug\DemoSite.Portal.csproj.CopyComplete
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\obj\Debug\DemoSite.Portal.dll
+D:\Git Programs\DemoSite.Portal\DemoSite.Portal\obj\Debug\DemoSite.Portal.pdb

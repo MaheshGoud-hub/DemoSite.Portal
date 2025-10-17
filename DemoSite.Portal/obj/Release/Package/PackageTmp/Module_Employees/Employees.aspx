@@ -20,7 +20,7 @@
                         <tr>
                             <td>Search Mode</td>
                             <td>
-                                <asp:DropDownList ID="ddlSelect" runat="server" class="sinput" TabIndex="1" Height="30px" >
+                                <asp:DropDownList ID="ddlSelect" runat="server" class="sinput" TabIndex="1" Height="30px">
                                     <asp:ListItem>Employee ID/Name</asp:ListItem>
                                     <asp:ListItem>EPF No</asp:ListItem>
                                     <asp:ListItem>ESI No</asp:ListItem>
@@ -33,13 +33,15 @@
                             </td>
                             <td style="font-weight: bold; width: 120px">Emp ID/Name :
                             </td>
-                            <td style="width: 190px"><asp:TextBox ID="txtsearch" runat="server" class="sinput" autocomplete="off" MaxLength="50"
-                                ToolTip="Enter Searched Employee ID Or Name"></asp:TextBox>
+                            <td style="width: 190px">
+                                <asp:TextBox ID="txtsearch" runat="server" class="sinput" autocomplete="off" MaxLength="50"
+                                    ToolTip="Enter Searched Employee ID Or Name"></asp:TextBox>
                             </td>
                             <td>
                                 <asp:Button ID="btnSearch" runat="server" Text="Search" class=" btn save" OnClick="btnSearch_Click" ToolTip="Search" />
                             </td>
-                            <td align="right"><a href="AddEmployee.aspx" class=" btn save">Add New Employee</a><br />
+                            <td align="right"><a id="pageredirectid" runat="server" class=" btn save">Add New Employee</a><br />
+                                <a href="AndroidEmployee.aspx" class=" btn save" runat="server" id="AndroidEmployeeLink">Android Employee</a>
                                 <a href="ApproveEmployee.aspx" class=" btn save" runat="server" id="ApproveEmployeeLink" visible="false">Approve Employee</a> </td>
                             <td align="right"><a href="EmpSalaryStructure.aspx" class=" btn save">Emp Salary Structure</a></td>
                         </tr>
@@ -137,22 +139,22 @@
 
                                         <asp:TemplateField HeaderText="Unit Details" ItemStyle-Width="40px">
                                             <ItemTemplate>
-                                                 <asp:Label ID="lblunitname" runat="server" Text="UnitName : " Style="font-weight: bold"></asp:Label>
+                                                <asp:Label ID="lblunitname" runat="server" Text="UnitName : " Style="font-weight: bold"></asp:Label>
                                                 <asp:Label ID="lblunitnamev" runat="server" Text='<%#Bind("ClientName")%>'></asp:Label><br />
-                                                
-                                                 <asp:Label ID="lblunitId" runat="server" Text="UnitId : " Style="font-weight: bold"></asp:Label>
-                                                 <asp:Label ID="lblunitIdv" runat="server" Text='<%#Bind("UnitId")%>'></asp:Label>
+
+                                                <asp:Label ID="lblunitId" runat="server" Text="UnitId : " Style="font-weight: bold"></asp:Label>
+                                                <asp:Label ID="lblunitIdv" runat="server" Text='<%#Bind("UnitId")%>'></asp:Label>
                                             </ItemTemplate>
                                             <ItemStyle Width="40px"></ItemStyle>
                                         </asp:TemplateField>
 
                                         <asp:TemplateField HeaderText="Status" ItemStyle-Width="30px">
-                                                <ItemTemplate>
-                                                    <asp:Label runat="server" ID="lblempGen" Text='<%#Bind("empstatus")%>'></asp:Label>
-                                                </ItemTemplate>
-                                            </asp:TemplateField>
+                                            <ItemTemplate>
+                                                <asp:Label runat="server" ID="lblempGen" Text='<%#Bind("empstatus")%>'></asp:Label>
+                                            </ItemTemplate>
+                                        </asp:TemplateField>
 
-                                       <asp:TemplateField HeaderText="Actions">
+                                        <asp:TemplateField HeaderText="Actions">
                                             <ItemTemplate>
                                                 <asp:ImageButton ID="lbtn_Select" ImageUrl="~/css/assets/view.png" runat="server"
                                                     ToolTip="View" OnClick="lbtn_Select_Click" Visible="false" />

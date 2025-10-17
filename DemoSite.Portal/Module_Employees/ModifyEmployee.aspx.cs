@@ -1133,27 +1133,23 @@ namespace DemoSite.Portal
                 var IdCardIssued = "01/01/1900";
                 string Image = "";
                 string path = "";
-                var LWI = "0"; 
+                var LWI = "0";
+                #region Images savng code done by Mahesh Goud on 2022-06-23
                 Image = txtEmpid.Text + "Photo.jpg";
 
-                if (FileUploadImage.HasFile)
+
+                if (FileUploadEmployeePhoto.HasFile)
                 {
 
-                    path = Path.GetFileName(FileUploadImage.PostedFile.FileName);
-                    FileUploadImage.PostedFile.SaveAs(Server.MapPath("~/assets/EmpPhotos/") + Image);
-                    Image1.ImageUrl = ("/assets/EmpPhotos/") + Image;
+                    path = Path.GetFileName(FileUploadEmployeePhoto.PostedFile.FileName);
+                    FileUploadEmployeePhoto.PostedFile.SaveAs(Server.MapPath("~/assets/EmpPhotos/") + Image);
+                    Image3.ImageUrl = ("/assets/EmpPhotos/") + Image;
 
                 }
                 else
                 {
-                    if (Image1.ImageUrl != null && Image1.ImageUrl != "")
-                    {
-                        Image1.ImageUrl = ("/assets/EmpPhotos/") + Image;
-                    }
-                    else
-                    {
-                        Image = "";
-                    }
+
+                    Image = "";
 
                 }
 
@@ -1166,14 +1162,14 @@ namespace DemoSite.Portal
 
                     pathSign = Path.GetFileName(FileUploadSign.PostedFile.FileName);
                     FileUploadSign.PostedFile.SaveAs(Server.MapPath("~/assets/EmpSign/") + Sign);
-                    Image2.ImageUrl = ("/assets/EmpSign/") + Sign;
+                    Image4.ImageUrl = ("/assets/EmpSign/") + Sign;
 
                 }
                 else
                 {
-                    if (Image2.ImageUrl != null && Image2.ImageUrl != "")
+                    if (Image4.ImageUrl != null && Image4.ImageUrl != "")
                     {
-                        Image2.ImageUrl = ("/assets/EmpSign/") + Sign;
+                        Image4.ImageUrl = ("/assets/EmpSign/") + Sign;
                     }
                     else
                     {
@@ -1181,6 +1177,33 @@ namespace DemoSite.Portal
                     }
 
                 }
+
+                string BankpassImage = "";
+                string BankpassImagepath = "";
+                BankpassImage = txtEmpid.Text + "BankpassBook.jpg";
+
+                if (FileUploadBankpassImage.HasFile)
+                {
+
+                    BankpassImagepath = Path.GetFileName(FileUploadBankpassImage.PostedFile.FileName);
+                    FileUploadBankpassImage.PostedFile.SaveAs(Server.MapPath("~/assets/EmpPhotos/") + BankpassImage);
+                    BankpassImageb.ImageUrl = ("/assets/EmpPhotos/") + BankpassImage;
+
+                }
+                else
+                {
+                    if (BankpassImageb.ImageUrl != null && BankpassImageb.ImageUrl != "")
+                    {
+                        BankpassImageb.ImageUrl = ("/assets/EmpPhotos/") + BankpassImage;
+                    }
+                    else
+                    {
+                        BankpassImage = "";
+                    }
+
+                }
+
+                // by rajesh on 08-06-2022 
                 string AadhaImage = "";
                 string AadhaImagepath = "";
                 AadhaImage = txtEmpid.Text + "AadharFrontPhoto.jpg";
@@ -1201,10 +1224,90 @@ namespace DemoSite.Portal
                     }
                     else
                     {
+                        lblMsg.Text = "Please fill Aadhar Photo.";
+                        return;
                         AadhaImage = "";
                     }
 
+
                 }
+
+                string AadhaImageback = "";
+                string AadhaImagepathback = "";
+                AadhaImageback = txtEmpid.Text + "AadharBackPhoto.jpg";
+
+                if (FileUploadAadarback.HasFile)
+                {
+
+                    AadhaImagepathback = Path.GetFileName(FileUploadAadarback.PostedFile.FileName);
+                    FileUploadAadarback.PostedFile.SaveAs(Server.MapPath("~/assets/EmpPhotos/") + AadhaImageback);
+                    Aadharbackimg.ImageUrl = ("/assets/EmpPhotos/") + AadhaImageback;
+
+                }
+                else
+                {
+                    if (Aadharbackimg.ImageUrl != null && Aadharbackimg.ImageUrl != "")
+                    {
+                        Aadharbackimg.ImageUrl = ("/assets/EmpPhotos/") + AadhaImageback;
+                    }
+                    else
+                    {
+                        lblMsg.Text = "Please fill Aadhar Photo.";
+                        return;
+                        AadhaImageback = "";
+                    }
+
+                }
+
+                string PanImage = "";
+                string PanImagepath = "";
+                PanImage = txtEmpid.Text + "PANFrontPhoto.jpg";
+
+                if (FileUploadpan.HasFile)
+                {
+
+                    PanImagepath = Path.GetFileName(FileUploadpan.PostedFile.FileName);
+                    FileUploadpan.PostedFile.SaveAs(Server.MapPath("~/assets/PanPhotos/") + PanImage);
+                    Imagepan.ImageUrl = ("/assets/EmpPhotos/") + PanImage;
+
+                }
+                else
+                {
+                    if (Imagepan.ImageUrl != null && Imagepan.ImageUrl != "")
+                    {
+                        Imagepan.ImageUrl = ("/assets/EmpPhotos/") + PanImage;
+                    }
+                    else
+                    {
+                        PanImage = "";
+                    }
+
+                }
+
+                string PanBackImage = "";
+                string PanBackImagepath = "";
+                PanBackImage = txtEmpid.Text + "PanBackPhoto.jpg";
+                if (FileUploadBackPanimage.HasFile)
+                {
+
+                    PanBackImagepath = Path.GetFileName(FileUploadBackPanimage.PostedFile.FileName);
+                    FileUploadBackPanimage.PostedFile.SaveAs(Server.MapPath("~/assets/EmpPhotos/") + PanBackImagepath);
+                    pancardBackimageb.ImageUrl = ("/assets/EmpPhotos/") + PanBackImagepath;
+
+                }
+                else
+                {
+                    if (pancardBackimageb.ImageUrl != null && pancardBackimageb.ImageUrl != "")
+                    {
+                        pancardBackimageb.ImageUrl = ("/EmpPhotos/") + PanImage;
+                    }
+                    else
+                    {
+                        PanBackImage = "";
+                    }
+
+                }
+                #endregion 
 
                 if (txtEmpDtofInterview.Text.Trim().Length != 0)
                 {
@@ -1697,6 +1800,18 @@ namespace DemoSite.Portal
                 BGVNumber = txtbgvno.Text;
                 #endregion for policerecord on 11-12-2015
 
+                #region Pocket Fame done by mahesh Goud on 2024-05-16
+                var PocketFame = 0;
+                if (rdbpocyes.Checked)
+                {
+                    PocketFame = 1;
+                }
+                else
+                {
+                    PocketFame = 0;
+                }
+                #endregion
+
                 #region    Begin Code For Stored Procedure Parameters
                 Hashtable ModifyEmployeeDetails = new Hashtable();
                 string AddEmpPersonalDetails = "ModifyEmpDetails";
@@ -1741,8 +1856,16 @@ namespace DemoSite.Portal
                 ModifyEmployeeDetails.Add("@ReportingManager", ReportingManager);
                 ModifyEmployeeDetails.Add("@IDCardIssued", IdCardIssued);
                 ModifyEmployeeDetails.Add("@IDCardValid", IdCardValid);
+                #region images passing done by Mahesh Goud on 2022-07-16
                 ModifyEmployeeDetails.Add("@Image", Image);
                 ModifyEmployeeDetails.Add("@Empsign", Sign);
+                ModifyEmployeeDetails.Add("@AadharCardImg", AadhaImage);
+                ModifyEmployeeDetails.Add("@AadharBackimg", AadhaImageback);
+                ModifyEmployeeDetails.Add("@BankPassBookImg", BankpassImage);
+                ModifyEmployeeDetails.Add("@PanCardImg", PanImage);
+                ModifyEmployeeDetails.Add("@PanCardImgBack", PanBackImage);
+                ModifyEmployeeDetails.Add("@PocketFame", PocketFame);
+                #endregion
                 ModifyEmployeeDetails.Add("@unitid", Unitid);
                 ModifyEmployeeDetails.Add("@Reliever", Reliever);
 
@@ -2828,12 +2951,28 @@ namespace DemoSite.Portal
 
                 if (dt.Rows[0]["Image"].ToString() != "")
                 {
-                    Image1.ImageUrl = ("/assets/EmpPhotos/") + dt.Rows[0]["Image"].ToString();
+                    Image3.ImageUrl = ("~/assets/EmpPhotos/") + dt.Rows[0]["Image"].ToString();
                 }
-
+                else
+                {
+                    Image3.ImageUrl = null;
+                }
                 if (dt.Rows[0]["EmpSign"].ToString() != "")
                 {
-                    Image2.ImageUrl = ("/assets/Empsign/") + dt.Rows[0]["EmpSign"].ToString();
+                    Image4.ImageUrl = ("~/assets/Empsign/") + dt.Rows[0]["EmpSign"].ToString();
+                }
+                else
+                {
+                    Image4.ImageUrl = null;
+                }
+
+                if (dt.Rows[0]["BankPassBookImg"].ToString().Length > 0)
+                {
+                    BankpassImageb.ImageUrl = ("/assets/EmpPhotos/") + dt.Rows[0]["BankPassBookImg"].ToString() + "?" + DateTime.Now.Ticks.ToString();
+                }
+                else
+                {
+                    BankpassImageb.ImageUrl = null;
                 }
 
 
@@ -3389,18 +3528,52 @@ namespace DemoSite.Portal
                         txtAadharCard.Text = dtpd.Rows[0]["AadharCardNo"].ToString();
                         txtAadharName.Text = dtpd.Rows[0]["AadharCardName"].ToString();
 
-                        if (dtpd.Rows[0]["AadharCardImg"].ToString().Length > 0)
-                        {
-                            AadharImg.ImageUrl = ("/assets/EmpPhotos/") + dtpd.Rows[0]["AadharCardImg"].ToString() + "?" + DateTime.Now.Ticks.ToString();
+                    #region New pancard back image changes done by Mahesh Goud on 2022-06-18 TicketNo 009436
+                    if (dtpd.Rows[0]["AadharCardImg"].ToString().Length > 0)
+                    {
+                        AadharImg.ImageUrl = ("/assets/EmpPhotos/") + dtpd.Rows[0]["AadharCardImg"].ToString() + "?" + DateTime.Now.Ticks.ToString();
 
 
-                        }
-                        else
-                        {
-                            AadharImg.ImageUrl = null;
-                        }
+                    }
+                    else
+                    {
+                        AadharImg.ImageUrl = null;
+                    }
+                    if (dtpd.Rows[0]["AadharBackimg"].ToString().Length > 0)
+                    {
+                        Aadharbackimg.ImageUrl = ("/assets/EmpPhotos/") + dtpd.Rows[0]["AadharBackimg"].ToString() + "?" + DateTime.Now.Ticks.ToString();
 
-                        drivingLicense = dtpd.Rows[0]["drivingLicense"].ToString();
+
+                    }
+                    else
+                    {
+                        Aadharbackimg.ImageUrl = null;
+                    }
+                    if (dtpd.Rows[0]["PanCardImg"].ToString().Length > 0)
+                    {
+                        Imagepan.ImageUrl = ("/assets/EmpPhotos/") + dtpd.Rows[0]["PanCardImg"].ToString() + "?" + DateTime.Now.Ticks.ToString();
+
+
+                    }
+                    else
+                    {
+                        Imagepan.ImageUrl = null;
+                    }
+
+
+
+                    if (dtpd.Rows[0]["PanCardImgBack"].ToString().Length > 0)
+                    {
+                        pancardBackimageb.ImageUrl = ("/assets/EmpPhotos/") + dtpd.Rows[0]["PanCardImgBack"].ToString() + "?" + DateTime.Now.Ticks.ToString();
+
+
+                    }
+                    else
+                    {
+                        pancardBackimageb.ImageUrl = null;
+                    }
+                    #endregion
+                    drivingLicense = dtpd.Rows[0]["drivingLicense"].ToString();
                         txtDrivingLicense.Text = dtpd.Rows[0]["drivingLicenseNo"].ToString();
                         txtDrivingLicenseName.Text = dtpd.Rows[0]["DrivingLicenseName"].ToString();
                         txtDrivingLicenseExpiry.Text = dtpd.Rows[0]["DrivingLicenseExpiryDate"].ToString();

@@ -10,6 +10,7 @@ using System.IO;
 using System.Globalization;
 using System.Text.RegularExpressions;
 using DemoSite.Portal.DAL;
+using Newtonsoft.Json;
 
 namespace DemoSite.Portal
 {
@@ -70,7 +71,174 @@ namespace DemoSite.Portal
                     LoadReportingManager();
                     LoadCitynames();
 
+                    #region KYC adar by rajesh
+                    if (Request.QueryString["AadhaarNo"] != null)
+                    {
+                        string qryn = "select AadhaarCardNo,AadhaarValidationResp,PANNo,PANResponse,BankAccountNo,IFSC,BankResponse,UANNo,AadhaartoUANResponse,isnull(AadhaarVerfStatus,'No') as AadhaarVerfStatus,isnull(PANVerfStatus,'No') as PANVerfStatus,isnull(BankVerfStatus,'No') as BankVerfStatus,isnull(UANVerfStatus,'No') as UANVerfStatus,ISNULL(EMPID,0) AS Empid from KYCVerfDetails where AadhaarCardNo='" + Request.QueryString["AadhaarNo"].ToString() + "'";
+                        DataTable dtn = config.ExecuteAdaptorAsyncWithQueryParams(qryn).Result;
 
+                        if (dtn.Rows.Count > 0)
+                        {
+                            var avr = dtn.Rows[0]["AadhaarValidationResp"].ToString();
+                            //var pvr = dtn.Rows[0]["PANResponse"].ToString();
+                            var bvr = dtn.Rows[0]["BankResponse"].ToString();
+                            //  var uvr = dtn.Rows[0]["AadhaartoUANResponse"].ToString();
+                            var aadharcardnum = dtn.Rows[0]["AadhaarCardNo"].ToString();
+                            // var PANNo = dtn.Rows[0]["PANNo"].ToString();
+                            var BankACNo = dtn.Rows[0]["BankAccountNo"].ToString();
+                            var IFSC = dtn.Rows[0]["IFSC"].ToString();
+                            // var UANNo = dtn.Rows[0]["UANNo"].ToString();
+                            var BankVerfStatus = dtn.Rows[0]["BankVerfStatus"].ToString();
+                            // var PANVerfStatus = dtn.Rows[0]["PANVerfStatus"].ToString();
+                            var AadhaarVerfStatus = dtn.Rows[0]["AadhaarVerfStatus"].ToString();
+                            // var UANVerfStatus = dtn.Rows[0]["UANVerfStatus"].ToString();
+
+
+
+
+                            if (avr.Length > 0)
+                            {
+                                AadhaarValidationResp resp3 = JsonConvert.DeserializeObject<AadhaarValidationResp>(avr);
+                                txtEmpFName.Text = txtAadharName.Text = resp3.data.full_name;
+                                txtAadharCard.Text = aadharcardnum;
+
+
+                                DateTime oDT = DateTime.ParseExact(resp3.data.dob, "yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture);
+                                txtEmpDtofBirth.Text = oDT.ToString("dd/MM/yyyy");
+
+                                if (resp3.data.gender == "M")
+                                {
+                                    rdbmale.Checked = true;
+                                }
+                                else if (resp3.data.gender == "F")
+                                {
+                                    rdbfemale.Checked = true;
+                                }
+                                else
+                                {
+                                    rdbTransgender.Checked = true;
+                                }
+
+                                //  txtPanCard.Text = PANNo;
+
+                                txtBankAccNum.Text = BankACNo;
+                                if (BankACNo.Length > 0)
+                                {
+                                    txtBankAccNum.Enabled = false;
+                                }
+                                txtIFSCcode.Text = IFSC;
+                                if (IFSC.Length > 0)
+                                {
+                                    txtIFSCcode.Enabled = false;
+                                }
+
+
+                                txtprLandmark.Text = resp3.data.address.house + " " + resp3.data.address.loc + " " + resp3.data.address.vtc + " " + resp3.data.address.loc + " " + resp3.data.address.dist + " " + resp3.data.address.state + " " + resp3.data.address.country + " " + resp3.data.zip;
+                                txtFatherName.Text = resp3.data.care_of;
+
+                                if (AadhaarVerfStatus == "YES")
+                                {
+                                    imgAadhaarV.Visible = true;
+                                    imgAadhaarNV.Visible = false;
+                                }
+                                else
+                                {
+                                    imgAadhaarV.Visible = false;
+                                    imgAadhaarNV.Visible = true;
+
+                                }
+
+
+                            }
+                            else
+                            {
+                                imgAadhaarNV.Visible = true;
+
+                            }
+
+                            //if (pvr.Length > 0)
+                            //{
+                            //    PANResponse resp4 = JsonConvert.DeserializeObject<PANResponse>(pvr);
+                            //    txtPanCardName.Text = resp4.data.full_name;
+
+                            //    if (PANVerfStatus == "YES")
+                            //    {
+                            //        imgPANV.Visible = true;
+                            //        imgPANNV.Visible = false;
+                            //    }
+                            //    else
+                            //    {
+                            //        imgPANV.Visible = false;
+                            //        imgPANNV.Visible = true;
+
+                            //    }
+                            //}
+                            //else
+                            //{
+                            //    imgPANNV.Visible = true;
+
+                            //}
+
+                            if (bvr.Length > 0)
+                            {
+                                BankAccountResponse resp5 = JsonConvert.DeserializeObject<BankAccountResponse>(bvr);
+                                txtBankName.Text = resp5.data.ifsc_details.bank_name;
+                                txtNameatBank.Text = resp5.data.full_name;
+                                txtbranchname.Text = resp5.data.ifsc_details.branch;
+
+
+                                if (BankVerfStatus == "YES")
+                                {
+                                    imgBankV.Visible = true;
+                                    imgBankNV.Visible = false;
+                                }
+                                else
+                                {
+                                    imgBankV.Visible = false;
+                                    imgBankNV.Visible = true;
+
+                                }
+                            }
+                            else
+                            {
+                                imgBankNV.Visible = true;
+
+                            }
+
+                            //if (uvr.Length > 0)
+                            //{
+                            //    AadhaarToUANResponse resp4 = JsonConvert.DeserializeObject<AadhaarToUANResponse>(uvr);
+                            //    txtSSNumber.Text = resp4.data.pf_uan;
+
+                            //    if (UANVerfStatus == "YES")
+                            //    {
+                            //        imgUANV.Visible = true;
+                            //        imgUANNV.Visible = false;
+                            //    }
+                            //    else
+                            //    {
+                            //        imgUANV.Visible = false;
+                            //        imgUANNV.Visible = true;
+
+                            //    }
+                            //}
+                            //else
+                            //{
+                            //    imgUANNV.Visible = true;
+
+                            //}
+
+                        }
+                    }
+                    else
+                    {
+                        //txtPanCardName.Enabled = true;
+                        //txtPanCard.Enabled = true;
+                        txtAadharCard.Enabled = true;
+                        txtAadharName.Enabled = true;
+
+                    }
+                    #endregion
 
                 }
             }

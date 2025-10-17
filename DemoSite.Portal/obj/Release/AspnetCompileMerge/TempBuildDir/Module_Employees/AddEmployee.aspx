@@ -185,10 +185,10 @@
                 if (status)
                     $('#<%= txtCriminalOffCName.ClientID%>').prop("disabled", false),
                         $('#<%= txtCriminalOffcaseNo.ClientID%>').prop("disabled", false),
-                    $('#<%= txtCriminalOff.ClientID%>').prop("disabled", false);
+                        $('#<%= txtCriminalOff.ClientID%>').prop("disabled", false);
                 else
                     $('#<%= txtCriminalOffCName.ClientID%>').prop("disabled", true),
-                            $('#<%= txtCriminalOffcaseNo.ClientID%>').prop("disabled", true),
+                        $('#<%= txtCriminalOffcaseNo.ClientID%>').prop("disabled", true),
                         $('#<%= txtCriminalOff.ClientID%>').prop("disabled", true);
             })
 
@@ -200,24 +200,24 @@
 
                 if (status)
                     $('#<%= txtCriminalProCName.ClientID%>').prop("disabled", false),
-                    $('#<%= txtCriminalProCaseNo.ClientID%>').prop("disabled", false),
+                        $('#<%= txtCriminalProCaseNo.ClientID%>').prop("disabled", false),
                         $('#<%= txtCriminalProOffence.ClientID%>').prop("disabled", false);
                 else
                     $('#<%= txtCriminalProCName.ClientID%>').prop("disabled", true),
-                $('#<%= txtCriminalProCaseNo.ClientID%>').prop("disabled", true),
-                    $('#<%= txtCriminalProOffence.ClientID%>').prop("disabled", true);
+                        $('#<%= txtCriminalProCaseNo.ClientID%>').prop("disabled", true),
+                        $('#<%= txtCriminalProOffence.ClientID%>').prop("disabled", true);
             })
 
             $("#<%= ChkCrimalArrest.ClientID%>").change(function () {
                 var status = this.checked;
                 if (status)
                     $('#<%= txtCriminalArrestCName.ClientID%>').prop("disabled", false),
-                    $('#<%= txtCriminalArrestCaseNo.ClientID%>').prop("disabled", false),
-                    $('#<%= txtCriminalArrestOffence.ClientID%>').prop("disabled", false);
+                        $('#<%= txtCriminalArrestCaseNo.ClientID%>').prop("disabled", false),
+                        $('#<%= txtCriminalArrestOffence.ClientID%>').prop("disabled", false);
                 else
                     $('#<%= txtCriminalArrestCName.ClientID%>').prop("disabled", true),
-                   $('#<%= txtCriminalArrestCaseNo.ClientID%>').prop("disabled", true),
-                   $('#<%= txtCriminalArrestOffence.ClientID%>').prop("disabled", true);
+                        $('#<%= txtCriminalArrestCaseNo.ClientID%>').prop("disabled", true),
+                        $('#<%= txtCriminalArrestOffence.ClientID%>').prop("disabled", true);
             })
 
             $("#<%= rdbResigned.ClientID%>").change(function () {
@@ -402,7 +402,7 @@
                 </div>
 
 
-                <div class="panel panel-inverse" style="height: 1420px";>
+                <div class="panel panel-inverse" style="height: 1820px";>
                     <div class="panel-heading">
 
 
@@ -470,7 +470,7 @@
                         <div style="text-align: right">
                             <asp:Label ID="txtmodifyempid" runat="server"></asp:Label>
                         </div>
-                        <div id="tabs" style="height: 1320px;margin-top:20px";>
+                        <div id="tabs" style="height: 1620px;margin-top:20px";>
                             <ul>
                                 <li><a href="#tabs-1">Personal Information</a></li>
                                 <li><a href="#tabs-2">References</a></li>
@@ -482,6 +482,110 @@
                             <div id="tabs-1">
                                 <asp:UpdatePanel runat="server" ID="uppersonal">
                                     <ContentTemplate>
+                                        <asp:Panel ID="Panel3" runat="server" GroupingText="<strong>&nbsp;KYC Aadhaar Verification Details&nbsp;</strong>" Style="margin-top: 10px">
+                                            <div style="padding: 10px">
+                                                <table cellpadding="5" cellspacing="5">
+
+                                                    <tr>
+
+                                                        <td style="padding-left: 18px">Aadhaar Card No</td>
+                                                        <td>
+                                                            <asp:TextBox ID="txtAadharCard" runat="server" MaxLength="12" class="sinput" Enabled="false" Style="margin-left: 5px" TabIndex="2"></asp:TextBox>
+                                                            <cc1:FilteredTextBoxExtender ID="FTBtxtAadharCard" runat="server" Enabled="True"
+                                                                TargetControlID="txtAadharCard" ValidChars="0123456789"></cc1:FilteredTextBoxExtender>
+
+                                                            <img src="../assets/KYC/Verfsuccess.png" width="30" height="30" style="padding: 2px; position: relative; left: 5px;" runat="server" id="imgAadhaarV" visible="false" />
+                                                            <img src="../assets/KYC/NotVerified.png" width="30" height="30" style="padding: 2px; position: relative; left: 5px;" runat="server" id="imgAadhaarNV" visible="false" />
+
+                                                        </td>
+
+
+                                                        <td style="width: 30px"></td>
+
+
+                                                        <td style="padding-left: 18px">Name on Aadhaar</td>
+                                                        <td>
+                                                            <asp:TextBox ID="txtAadharName" runat="server" class="sinput" Width="250px" Style="margin-left: 5px"></asp:TextBox>
+                                                        </td>
+                                                    </tr>
+
+                                                    <tr style="display: none">
+                                                        <td>
+                                                            <asp:CheckBox ID="ChkAadharCard" runat="server" Text="  Aadhaar Card" TabIndex="1" OnCheckedChanged="ChkAadharCard_CheckedChanged" AutoPostBack="true" Style="font-weight: bold" />
+                                                        </td>
+                                                    </tr>
+
+                                                    <tr runat="server" visible="false">
+
+                                                        <td style="padding-left: 18px">Image
+                                                        </td>
+                                                        <td>
+                                                            <asp:HyperLink ID="AadharImga" runat="server">
+                                                                <asp:Image ID="AadharImg" runat="server" Height="85" Width="85" />
+                                                            </asp:HyperLink>
+                                                        </td>
+                                                    </tr>
+                                                    <tr runat="server" visible="false">
+                                                        <td>Modify Image</td>
+                                                        <td>
+                                                            <asp:FileUpload ID="FileUploadAadharImage" runat="server" /></td>
+                                                    </tr>
+                                                </table>
+                                            </div>
+
+                                        </asp:Panel>
+                                        <asp:Panel ID="PnlBankVerfDetails" runat="server" GroupingText="<strong>&nbsp;KYC Bank Verification Details&nbsp;</strong>" Style="margin-top: 10px">
+                                            <div style="padding: 10px">
+                                                <table cellpadding="5" cellspacing="5">
+                                                    <tr>
+                                                        <td style="padding-left: 18px; width: 117px">Bank A/C No.
+                                                        </td>
+                                                        <td>
+                                                            <asp:TextBox ID="txtBankAccNum" TabIndex="2" runat="server" class="sinput"></asp:TextBox>
+                                                            <img src="../assets/KYC/Verfsuccess.png" width="30" height="30" style="padding: 2px; position: relative; left: 5px;" runat="server" id="imgBankV" visible="false" />
+                                                            <img src="../assets/KYC/NotVerified.png" width="30" height="30" style="padding: 2px; position: relative; left: 5px;" runat="server" id="imgBankNV" visible="false" />
+                                                        </td>
+                                                        <td style="width: 30px"></td>
+                                                        <td style="padding-left: 18px; width: 125px">Name at Bank
+                                                         <td>
+                                                             <asp:TextBox ID="txtNameatBank" runat="server" MaxLength="20" Width="250px" Enabled="false" TabIndex="4" class="sinput"> </asp:TextBox>
+                                                         </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td style="padding-left: 18px; width: 125px">IFSC Code
+                                                        </td>
+                                                        <td>
+                                                            <asp:TextBox ID="txtIFSCcode" runat="server" MaxLength="20" TabIndex="4" class="sinput"> </asp:TextBox>
+                                                        </td>
+                                                        <td style="width: 30px"></td>
+                                                        <td style="padding-left: 18px; width: 117px">Bank Name
+                                                        </td>
+                                                        <td>
+                                                            <asp:TextBox ID="txtBankName" TabIndex="2" runat="server" Width="250px" class="sinput" Enabled="false" Style="margin-top: 5px"></asp:TextBox>
+
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <tr>
+                                                            <td style="padding-left: 18px; width: 125px">Branch Name
+                                                            </td>
+                                                            <td>
+                                                                <asp:TextBox ID="txtbranchname" runat="server" TabIndex="3" class="sinput"> </asp:TextBox>
+                                                            </td>
+                                                         <td style="width: 30px"></td>
+
+                                                             <td style="padding-left: 18px; width: 125px">Bank Name:
+                                                        </td>
+                                                        <td>
+                                                            <asp:DropDownList ID="ddlbankname" runat="server" TabIndex="1" class="sdrop" MaxLength="100">
+                                                            </asp:DropDownList>
+                                                        </td>
+                                                        </tr>
+                                                    </tr>
+                                                </table>
+                                            </div>
+                                        </asp:Panel>
+                                        <asp:Panel ID="PnlBasicInformation" runat="server" GroupingText="<strong>&nbsp;Basic Information&nbsp;</strong>" Style="margin-top: 10px;">
                                         <div class="dashboard_firsthalf">
                                             <table cellpadding="5" cellspacing="5">
                                                 <tr>
@@ -766,7 +870,15 @@
                                                         </cc1:FilteredTextBoxExtender>
                                                     </td>
                                                 </tr>
+                                                <tr>
+                                                                <td>Pocket Fame
+                                                                </td>
+                                                                <td>
+                                                                    <asp:RadioButton ID="rdbpocyes" TabIndex="8" runat="server" GroupName="poc" Text="Yes" />
+                                                                    <asp:RadioButton ID="rdbpocno" TabIndex="9" runat="server" GroupName="poc" Text="No" Checked="true" Style="margin-left: 17px" />
 
+                                                                </td>
+                                                            </tr>
                                                 <tr style="visibility: hidden">
                                                     <td>Community/Classification
                                                     </td>
@@ -1018,6 +1130,7 @@
 
                                             </table>
                                         </div>
+                                             </asp:Panel>
                                         <asp:Panel ID="PnlPFDetails" runat="server" GroupingText="<strong>&nbsp;PF Details&nbsp;</strong>" Style="margin-top: 10px">
                                             <div class="dashboard_firsthalf" style="padding: 10px">
                                                 <table cellpadding="5" cellspacing="5">
@@ -1175,7 +1288,7 @@
                                         </asp:Panel>
 
                                         <asp:Panel ID="PnlProofsSubmitted" runat="server" GroupingText="<strong>&nbsp;Proofs Submitted&nbsp;</strong>" Style="margin-top: 10px">
-                                            <div class="dashboard_firsthalf" style="padding: 10px">
+                                           <%-- <div class="dashboard_firsthalf" style="padding: 10px">
                                                 <table cellpadding="5" cellspacing="5">
                                                     <tr>
                                                         <td>
@@ -1215,7 +1328,7 @@
                                                             <asp:FileUpload ID="FileUploadAadharImage" runat="server" /></td>
                                                     </tr>
                                                 </table>
-                                            </div>
+                                            </div>--%>
 
                                             <div class="dashboard_secondhalf" style="padding: 10px">
                                                 <table cellpadding="5" cellspacing="5">
@@ -1243,9 +1356,9 @@
                                                 </table>
                                             </div>
                                         </asp:Panel>
-                                        <asp:Panel ID="PnlBankDetails" runat="server" GroupingText="<strong>&nbsp;Bank Details&nbsp;</strong>">
+                                        <asp:Panel ID="PnlBankDetails" runat="server" Visible="false" GroupingText="<strong>&nbsp;Bank Details&nbsp;</strong>">
 
-                                            <div class="dashboard_firsthalf" style="padding: 10px">
+<%--                                            <div class="dashboard_firsthalf" style="padding: 10px">
                                                 <table cellpadding="5" cellspacing="5">
                                                     <tr>
                                                         <td>Bank Name:
@@ -1279,7 +1392,7 @@
 
 
                                                 </table>
-                                            </div>
+                                            </div>--%>
 
                                         </asp:Panel>
 
@@ -1906,13 +2019,13 @@
 
                                     <div class="dashboard_firsthalf" style="padding: 10px">
                                         <table cellpadding="5" cellspacing="5">
-                                            <tr>
+                                           <%-- <tr>
                                                 <td>Branch Name
                                                 </td>
                                                 <td>
                                                     <asp:TextBox ID="txtbranchname" runat="server" MaxLength="80" TabIndex="3" class="sinput"> </asp:TextBox>
                                                 </td>
-                                            </tr>
+                                            </tr>--%>
                                             <tr>
                                                 <td>Branch Code
                                                 </td>

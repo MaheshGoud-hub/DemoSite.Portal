@@ -111,28 +111,28 @@ https://go.microsoft.com/fwlink/?LinkID=208121.
       <publishTime>05/20/2020 14:04:00</publishTime>
     </File>
     <File Include="bin/App_global.asax.compiled">
-      <publishTime>01/23/2025 11:19:29</publishTime>
+      <publishTime>10/17/2025 10:49:55</publishTime>
     </File>
     <File Include="bin/App_global.asax.dll">
-      <publishTime>01/23/2025 11:19:29</publishTime>
+      <publishTime>10/17/2025 10:49:55</publishTime>
     </File>
     <File Include="bin/BouncyCastle.Cryptography.dll">
       <publishTime>05/27/2024 12:25:46</publishTime>
     </File>
     <File Include="bin/ClosedXML.dll">
-      <publishTime>11/15/2024 05:56:40</publishTime>
+      <publishTime>05/15/2025 02:21:28</publishTime>
     </File>
     <File Include="bin/ClosedXML.Parser.dll">
-      <publishTime>01/18/2024 01:21:36</publishTime>
+      <publishTime>04/04/2025 04:41:52</publishTime>
     </File>
     <File Include="bin/ClosedXML.pdb">
-      <publishTime>11/15/2024 05:56:40</publishTime>
+      <publishTime>05/15/2025 02:21:28</publishTime>
     </File>
     <File Include="bin/DemoSite.Portal.dll">
-      <publishTime>01/23/2025 11:19:16</publishTime>
+      <publishTime>10/17/2025 10:49:40</publishTime>
     </File>
     <File Include="bin/DemoSite.Portal.pdb">
-      <publishTime>01/23/2025 11:19:16</publishTime>
+      <publishTime>10/17/2025 10:49:40</publishTime>
     </File>
     <File Include="bin/DocumentFormat.OpenXml.dll">
       <publishTime>11/23/2024 00:20:12</publishTime>
@@ -144,25 +144,25 @@ https://go.microsoft.com/fwlink/?LinkID=208121.
       <publishTime>09/25/2015 16:03:22</publishTime>
     </File>
     <File Include="bin/EPPlus.dll">
-      <publishTime>12/09/2024 19:31:38</publishTime>
+      <publishTime>10/09/2025 17:06:10</publishTime>
     </File>
     <File Include="bin/EPPlus.Interfaces.dll">
-      <publishTime>11/15/2024 19:29:58</publishTime>
+      <publishTime>08/15/2025 20:27:14</publishTime>
     </File>
     <File Include="bin/EPPlus.System.Drawing.dll">
-      <publishTime>11/15/2024 19:30:14</publishTime>
+      <publishTime>08/15/2025 20:27:26</publishTime>
     </File>
     <File Include="bin/ExcelDataReader.DataSet.dll">
-      <publishTime>06/23/2024 02:10:56</publishTime>
+      <publishTime>09/22/2025 00:22:18</publishTime>
     </File>
     <File Include="bin/ExcelDataReader.DataSet.pdb">
-      <publishTime>06/23/2024 02:10:56</publishTime>
+      <publishTime>09/22/2025 00:22:18</publishTime>
     </File>
     <File Include="bin/ExcelDataReader.dll">
-      <publishTime>06/23/2024 02:10:44</publishTime>
+      <publishTime>09/22/2025 00:21:58</publishTime>
     </File>
     <File Include="bin/ExcelDataReader.pdb">
-      <publishTime>06/23/2024 02:10:44</publishTime>
+      <publishTime>09/22/2025 00:21:58</publishTime>
     </File>
     <File Include="bin/ExcelNumberFormat.dll">
       <publishTime>10/02/2020 08:42:28</publishTime>
@@ -182,6 +182,12 @@ https://go.microsoft.com/fwlink/?LinkID=208121.
     <File Include="bin/Microsoft.IO.RecyclableMemoryStream.dll">
       <publishTime>06/12/2024 01:53:46</publishTime>
     </File>
+    <File Include="bin/Microsoft.Win32.Primitives.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/netstandard.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
     <File Include="bin/Newtonsoft.Json.dll">
       <publishTime>03/08/2023 12:39:56</publishTime>
     </File>
@@ -189,7 +195,7 @@ https://go.microsoft.com/fwlink/?LinkID=208121.
       <publishTime>06/30/2024 16:20:06</publishTime>
     </File>
     <File Include="bin/RBush.dll">
-      <publishTime>11/14/2024 19:13:18</publishTime>
+      <publishTime>11/18/2024 21:18:48</publishTime>
     </File>
     <File Include="bin/RestSharp.Net2.dll">
       <publishTime>03/20/2012 22:05:54</publishTime>
@@ -344,11 +350,71 @@ https://go.microsoft.com/fwlink/?LinkID=208121.
     <File Include="bin/SixLabors.Fonts.dll">
       <publishTime>08/11/2023 17:34:56</publishTime>
     </File>
+    <File Include="bin/System.AppContext.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
     <File Include="bin/System.Buffers.dll">
       <publishTime>02/19/2020 15:35:18</publishTime>
     </File>
+    <File Include="bin/System.Collections.Concurrent.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Collections.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Collections.NonGeneric.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Collections.Specialized.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
     <File Include="bin/System.ComponentModel.Annotations.dll">
       <publishTime>05/15/2018 13:29:36</publishTime>
+    </File>
+    <File Include="bin/System.ComponentModel.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.ComponentModel.EventBasedAsync.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.ComponentModel.Primitives.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.ComponentModel.TypeConverter.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Console.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Data.Common.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Diagnostics.Contracts.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Diagnostics.Debug.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Diagnostics.FileVersionInfo.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Diagnostics.Process.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Diagnostics.StackTrace.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Diagnostics.TextWriterTraceListener.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Diagnostics.Tools.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Diagnostics.TraceSource.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Diagnostics.Tracing.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
     </File>
     <File Include="bin/System.Drawing.Common.dll">
       <publishTime>03/20/2024 05:10:58</publishTime>
@@ -356,14 +422,236 @@ https://go.microsoft.com/fwlink/?LinkID=208121.
     <File Include="bin/System.Drawing.Common.pdb">
       <publishTime>03/20/2024 05:10:58</publishTime>
     </File>
+    <File Include="bin/System.Drawing.Primitives.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Dynamic.Runtime.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Globalization.Calendars.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Globalization.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Globalization.Extensions.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.IO.Compression.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.IO.Compression.ZipFile.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.IO.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.IO.FileSystem.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.IO.FileSystem.DriveInfo.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.IO.FileSystem.Primitives.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.IO.FileSystem.Watcher.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.IO.IsolatedStorage.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.IO.MemoryMappedFiles.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.IO.Pipes.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.IO.UnmanagedMemoryStream.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Linq.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Linq.Expressions.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Linq.Parallel.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Linq.Queryable.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
     <File Include="bin/System.Memory.dll">
       <publishTime>05/08/2022 09:01:02</publishTime>
+    </File>
+    <File Include="bin/System.Net.Http.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Net.NameResolution.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Net.NetworkInformation.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Net.Ping.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Net.Primitives.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Net.Requests.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Net.Security.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Net.Sockets.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Net.WebHeaderCollection.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Net.WebSockets.Client.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Net.WebSockets.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
     </File>
     <File Include="bin/System.Numerics.Vectors.dll">
       <publishTime>05/15/2018 18:59:44</publishTime>
     </File>
+    <File Include="bin/System.ObjectModel.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Reflection.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Reflection.Extensions.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Reflection.Primitives.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Resources.Reader.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Resources.ResourceManager.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Resources.Writer.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
     <File Include="bin/System.Runtime.CompilerServices.Unsafe.dll">
       <publishTime>11/15/2019 14:07:58</publishTime>
+    </File>
+    <File Include="bin/System.Runtime.CompilerServices.VisualC.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Runtime.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Runtime.Extensions.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Runtime.Handles.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Runtime.InteropServices.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Runtime.InteropServices.RuntimeInformation.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Runtime.Numerics.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Runtime.Serialization.Formatters.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Runtime.Serialization.Json.dll">
+      <publishTime>10/29/2024 09:53:06</publishTime>
+    </File>
+    <File Include="bin/System.Runtime.Serialization.Primitives.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Runtime.Serialization.Xml.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Security.Claims.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Security.Cryptography.Algorithms.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Security.Cryptography.Csp.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Security.Cryptography.Encoding.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Security.Cryptography.Primitives.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Security.Cryptography.X509Certificates.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Security.Principal.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Security.SecureString.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Text.Encoding.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Text.Encoding.Extensions.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Text.RegularExpressions.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Threading.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Threading.Overlapped.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Threading.Tasks.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Threading.Tasks.Parallel.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Threading.Thread.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Threading.ThreadPool.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Threading.Timer.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.ValueTuple.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Xml.ReaderWriter.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Xml.XDocument.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Xml.XmlDocument.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Xml.XmlSerializer.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Xml.XPath.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
+    </File>
+    <File Include="bin/System.Xml.XPath.XDocument.dll">
+      <publishTime>10/29/2024 09:53:07</publishTime>
     </File>
     <File Include="bootstrap/css/bootstrap.css">
       <publishTime>04/12/2023 08:39:59</publishTime>
@@ -615,13 +903,13 @@ https://go.microsoft.com/fwlink/?LinkID=208121.
       <publishTime>04/12/2023 08:39:59</publishTime>
     </File>
     <File Include="css/boostrap/js/bootstrap.js">
-      <publishTime>04/12/2023 08:39:59</publishTime>
+      <publishTime>10/29/2024 11:34:03</publishTime>
     </File>
     <File Include="css/boostrap/js/bootstrap.min.js">
-      <publishTime>04/12/2023 08:39:59</publishTime>
+      <publishTime>10/29/2024 11:34:03</publishTime>
     </File>
     <File Include="css/boostrap/js/npm.js">
-      <publishTime>04/12/2023 08:39:59</publishTime>
+      <publishTime>10/29/2024 11:34:03</publishTime>
     </File>
     <File Include="css/chosen.css">
       <publishTime>04/12/2023 08:39:59</publishTime>
@@ -870,7 +1158,7 @@ https://go.microsoft.com/fwlink/?LinkID=208121.
       <publishTime>04/12/2023 08:39:59</publishTime>
     </File>
     <File Include="ErrorLog/ErrorLog.txt">
-      <publishTime>01/23/2025 10:29:19</publishTime>
+      <publishTime>10/16/2025 11:51:08</publishTime>
     </File>
     <File Include="FameService.asmx">
       <publishTime>04/12/2023 08:39:58</publishTime>
@@ -1044,7 +1332,10 @@ https://go.microsoft.com/fwlink/?LinkID=208121.
       <publishTime>01/08/2025 13:40:54</publishTime>
     </File>
     <File Include="Module_Employees/AddEmployee.aspx">
-      <publishTime>01/08/2025 13:40:54</publishTime>
+      <publishTime>10/16/2025 16:07:24</publishTime>
+    </File>
+    <File Include="Module_Employees/AndroidEmployee.aspx">
+      <publishTime>10/16/2025 16:08:06</publishTime>
     </File>
     <File Include="Module_Employees/ApproveEmployee.aspx">
       <publishTime>01/08/2025 13:40:54</publishTime>
@@ -1059,7 +1350,7 @@ https://go.microsoft.com/fwlink/?LinkID=208121.
       <publishTime>01/08/2025 13:40:54</publishTime>
     </File>
     <File Include="Module_Employees/Employees.aspx">
-      <publishTime>01/08/2025 13:40:54</publishTime>
+      <publishTime>10/16/2025 09:48:01</publishTime>
     </File>
     <File Include="Module_Employees/EmpSalaryStructure.aspx">
       <publishTime>01/08/2025 13:40:54</publishTime>
@@ -1067,11 +1358,14 @@ https://go.microsoft.com/fwlink/?LinkID=208121.
     <File Include="Module_Employees/EmpShiftDetails.aspx">
       <publishTime>01/08/2025 13:40:54</publishTime>
     </File>
+    <File Include="Module_Employees/EnrolEmp.aspx">
+      <publishTime>10/16/2025 12:02:54</publishTime>
+    </File>
     <File Include="Module_Employees/ModifyAttendance.aspx">
       <publishTime>01/08/2025 13:40:54</publishTime>
     </File>
     <File Include="Module_Employees/ModifyEmployee.aspx">
-      <publishTime>01/08/2025 13:40:55</publishTime>
+      <publishTime>10/16/2025 16:06:38</publishTime>
     </File>
     <File Include="Module_Employees/NewLoan.aspx">
       <publishTime>01/08/2025 13:40:54</publishTime>
@@ -1578,7 +1872,7 @@ https://go.microsoft.com/fwlink/?LinkID=208121.
       <publishTime>01/08/2025 13:40:57</publishTime>
     </File>
     <File Include="PrecompiledApp.config">
-      <publishTime>01/23/2025 11:19:21</publishTime>
+      <publishTime>10/17/2025 10:49:50</publishTime>
     </File>
     <File Include="Reminders.aspx">
       <publishTime>01/08/2025 13:41:00</publishTime>
@@ -3873,7 +4167,7 @@ https://go.microsoft.com/fwlink/?LinkID=208121.
       <publishTime>04/12/2023 08:39:58</publishTime>
     </File>
     <File Include="Web.config">
-      <publishTime>01/23/2025 11:19:18</publishTime>
+      <publishTime>10/17/2025 10:49:43</publishTime>
     </File>
   </ItemGroup>
 </Project>

@@ -364,7 +364,15 @@
                                                                     ValidChars=".0123456789"></cc1:FilteredTextBoxExtender>
                                                             </td>
                                                         </tr>
+                                                        <tr>
+                                                                <td>Pocket Fame
+                                                                </td>
+                                                                <td>
+                                                                    <asp:RadioButton ID="rdbpocyes" TabIndex="8" runat="server" GroupName="poc" Text="Yes" />
+                                                                    <asp:RadioButton ID="rdbpocno" TabIndex="9" runat="server" GroupName="poc" Text="No" Checked="true" Style="margin-left: 17px" />
 
+                                                                </td>
+                                                            </tr>
                                                         <tr style="visibility: hidden">
                                                             <td>Community/Classification </td>
                                                             <td style="padding-top: 10px">
@@ -816,23 +824,32 @@
                                                             <asp:TextBox ID="txtAadharName" runat="server" class="sinput" Enabled="false" Style="margin-left: 5px"></asp:TextBox>
                                                         </td>
                                                     </tr>
-                                                    <tr runat="server" visible="false">
-                                                        <td style="padding-left: 18px">Image
+                                                    <tr runat="server">
+                                                        <td style="padding-left: 18px">Front Image <span style="color: Red">*</span>
                                                         </td>
                                                         <td>
                                                             <asp:HyperLink ID="AadharImga" runat="server">
-                                                                <div class="zoom">
-                                                                    <asp:Image ID="AadharImg" runat="server" Height="85" Width="85" />
-                                                                </div>
+                                                                <asp:Image ID="AadharImg" runat="server" Height="85" Width="85" />
+                                                            </asp:HyperLink>
+                                                        </td>
+
+                                                        <td style="padding-left: 18px">Back Image<span style="color: Red">*</span>
+                                                        </td>
+                                                        <td>
+                                                            <asp:HyperLink ID="Aadharbackimga" runat="server">
+                                                                <asp:Image ID="Aadharbackimg" runat="server" Height="85" Width="85" />
                                                             </asp:HyperLink>
                                                         </td>
                                                     </tr>
-                                                    <tr runat="server" visible="false">
+                                                    <tr runat="server">
                                                         <td>Modify Image</td>
                                                         <td>
                                                             <asp:FileUpload ID="FileUploadAadharImage" runat="server" /></td>
-                                                    </tr>
 
+                                                        <td>Modify Image</td>
+                                                        <td>
+                                                            <asp:FileUpload ID="FileUploadAadarback" runat="server" /></td>
+                                                    </tr>
                                                 </table>
                                             </div>
 
@@ -855,6 +872,38 @@
                                                         <td style="padding-left: 18px">KYC Name</td>
                                                         <td>
                                                             <asp:TextBox ID="txtPanCardName" runat="server" class="sinput" Enabled="false"></asp:TextBox>
+                                                        </td>
+                                                    </tr>
+                                                    <tr runat="server">
+                                                        <td style="padding-left: 18px">Front Image
+                                                        </td>
+                                                        <td>
+                                                            <asp:HyperLink ID="panimage" runat="server">
+                                                                <div class="zoom">
+                                                                    <asp:Image ID="Imagepan" runat="server" Height="85" Width="85" />
+                                                                </div>
+                                                            </asp:HyperLink>
+                                                        </td>
+                                                    </tr>
+                                                    <tr runat="server">
+                                                        <td>Modify Image</td>
+                                                        <td>
+                                                            <asp:FileUpload ID="FileUploadpan" runat="server" /></td>
+                                                    </tr>
+                                                    <tr runat="server">
+                                                        <td style="padding-left: 18px">Back Image
+                                                        </td>
+                                                        <td>
+                                                            <asp:HyperLink ID="PancardBackImagea" runat="server">
+                                                                <asp:Image ID="pancardBackimageb" runat="server" Height="85" Width="85" />
+                                                            </asp:HyperLink>
+                                                        </td>
+                                                    </tr>
+                                                    <tr runat="server">
+                                                        <td>Modify Image</td>
+                                                        <td>
+                                                            <asp:FileUpload ID="FileUploadBackPanimage" runat="server" />
+
                                                         </td>
                                                     </tr>
 
@@ -882,7 +931,22 @@
                                                             <asp:TextBox ID="txtBankAccNum" TabIndex="2" runat="server" class="sinput"></asp:TextBox>
                                                         </td>
                                                     </tr>
-
+                                                    <tr runat="server">
+                                                        <td style="padding-left: 18px">Image
+                                                        </td>
+                                                        <td>
+                                                            <asp:HyperLink ID="Bankpassimagea" runat="server">
+                                                                <div class="zoom">
+                                                                    <asp:Image ID="BankpassImageb" runat="server" Height="85" Width="85" />
+                                                                </div>
+                                                            </asp:HyperLink>
+                                                        </td>
+                                                    </tr>
+                                                    <tr runat="server">
+                                                        <td>Modify Image</td>
+                                                        <td>
+                                                            <asp:FileUpload ID="FileUploadBankpassImage" runat="server" /></td>
+                                                    </tr>
                                                 </table>
                                             </div>
                                             <div class="dashboard_secondhalf" style="padding: 10px">
@@ -949,43 +1013,27 @@
 
                                             <div class="dashboard_firsthalf">
                                                 <table cellpadding="5" cellspacing="5" style="margin-top: 10px">
-                                                    <tr>
+                                                                                                       <tr>
                                                         <td>Employee Photo</td>
                                                         <td>
-                                                            <asp:Image ID="Image1" runat="server" Height="150" Width="150" /></td>
+                                                            <asp:Image ID="Image3" runat="server" Height="150" Width="150" /></td>
 
                                                     </tr>
                                                     <tr>
                                                         <td>Modify Image</td>
                                                         <td>
-                                                            <asp:FileUpload ID="FileUploadImage" runat="server" TabIndex="42" /></td>
+                                                            <asp:FileUpload ID="FileUploadEmployeePhoto" runat="server" TabIndex="42" /></td>
                                                         <td>&nbsp;
                                                         </td>
                                                     </tr>
-                                                    <%--<tr>
-                                           
-                                           
-                                            <td>
-                                            <asp:FileUpload ID="FileUpload1" runat="server"  ViewStateMode="Enabled" /></td>
-                                                 <%--<cc1:AsyncFileUpload OnClientUploadError="uploadError"
-                                                OnClientUploadComplete="uploadComplete" runat="server"
-                                                ID="FileUploadImage" Width="400px" UploaderStyle="Modern"
-                                                CompleteBackColor = "White"
-                                                UploadingBackColor="#CCFFFF"  
-                                                 />
-                                                </td>
-                                        </tr>--%>
+
                                                 </table>
                                             </div>
-
-
-
-
 
                                             <div class="dashboard_Secondhalf">
                                                 <table cellpadding="5" cellspacing="5" style="display: none">
 
-                                                    <tr>
+                                                     <tr>
                                                         <td style="height: 105px"></td>
                                                     </tr>
 
@@ -993,7 +1041,7 @@
 
                                                         <td>Emp Sign</td>
                                                         <td>
-                                                            <asp:Image ID="Image2" runat="server" Height="50" Width="200" /></td>
+                                                            <asp:Image ID="Image4" runat="server" Height="50" Width="200" /></td>
                                                     </tr>
                                                     <tr>
                                                         <td>Modify Sign</td>

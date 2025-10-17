@@ -32,7 +32,7 @@ namespace DemoSite.Portal
                         Response.Redirect("login.aspx");
                     }
                     DisplayData();
-
+                    EmpEnrolmentPageRedirect();
                 }
                 
 
@@ -42,7 +42,39 @@ namespace DemoSite.Portal
 
             }
         }
+        public void EmpEnrolmentPageRedirect()
+        {
 
+            string uname = Session["UserId"] as string;
+
+            if (String.IsNullOrEmpty(uname) == false)
+            {
+                string qry = "select isnull(KYCEnrol,0) as KYC from logindetails where username='" + Session["UserId"].ToString() + "'";
+                DataTable dt = config.ExecuteAdaptorAsyncWithQueryParams(qry).Result;
+
+                bool KYC = false;
+
+                if (dt.Rows.Count > 0)
+                {
+                    KYC = bool.Parse(dt.Rows[0]["KYC"].ToString());
+                }
+
+                if (KYC == true)
+                {
+                    pageredirectid.Attributes["href"] = "EnrolEmp.aspx";
+                }
+                else
+                {
+                    pageredirectid.Attributes["href"] = "AddEmployee.aspx";
+
+                }
+            }
+            else
+            {
+                pageredirectid.Attributes["href"] = "AddEmployee.aspx";
+
+            }
+        }
         public void DisplayData()
         {
             DataTable DtEmployees = new DataTable();

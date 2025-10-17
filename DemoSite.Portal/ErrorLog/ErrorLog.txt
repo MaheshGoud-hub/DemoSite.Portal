@@ -1659,3 +1659,218 @@ Source: System.Web
 TargetSite: Boolean HandleError(System.Exception)
 -----------------------------------------------------------
 
+Time: 16/10/2025 11:28:18 AM
+-----------------------------------------------------------
+Message: The control with ID 'uppanel' requires a ScriptManager on the page. The ScriptManager must appear before any controls that need it.
+StackTrace:    at System.Web.UI.Page.HandleError(Exception e)
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequestWithNoAssert(HttpContext context)
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.module_employees_enrolemp_aspx.ProcessRequest(HttpContext context) in c:\Users\diyos\AppData\Local\Temp\Temporary ASP.NET Files\vs\efbd427e\285e974\App_Web_b1mvs2kg.1.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+Source: System.Web
+TargetSite: Boolean HandleError(System.Exception)
+-----------------------------------------------------------
+
+Time: 16/10/2025 11:29:08 AM
+-----------------------------------------------------------
+Message: Value cannot be null.
+Parameter name: control
+StackTrace:    at System.Web.UI.Page.HandleError(Exception e)
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequestWithNoAssert(HttpContext context)
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.module_employees_enrolemp_aspx.ProcessRequest(HttpContext context) in c:\Users\diyos\AppData\Local\Temp\Temporary ASP.NET Files\vs\efbd427e\285e974\App_Web_ridvboht.0.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+Source: System.Web
+TargetSite: Boolean HandleError(System.Exception)
+-----------------------------------------------------------
+
+Time: 16/10/2025 11:29:17 AM
+-----------------------------------------------------------
+Message: Value cannot be null.
+Parameter name: control
+StackTrace:    at System.Web.UI.Page.HandleError(Exception e)
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequestWithNoAssert(HttpContext context)
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.module_employees_enrolemp_aspx.ProcessRequest(HttpContext context) in c:\Users\diyos\AppData\Local\Temp\Temporary ASP.NET Files\vs\efbd427e\285e974\App_Web_ridvboht.0.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+Source: System.Web
+TargetSite: Boolean HandleError(System.Exception)
+-----------------------------------------------------------
+
+Time: 16/10/2025 11:29:38 AM
+-----------------------------------------------------------
+Message: Value cannot be null.
+Parameter name: control
+StackTrace:    at System.Web.UI.Page.HandleError(Exception e)
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequestWithNoAssert(HttpContext context)
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.module_employees_enrolemp_aspx.ProcessRequest(HttpContext context) in c:\Users\diyos\AppData\Local\Temp\Temporary ASP.NET Files\vs\efbd427e\285e974\App_Web_ridvboht.0.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+Source: System.Web
+TargetSite: Boolean HandleError(System.Exception)
+-----------------------------------------------------------
+
+Time: 16/10/2025 11:30:27 AM
+-----------------------------------------------------------
+Message: Value cannot be null.
+Parameter name: control
+StackTrace:    at System.Web.UI.Page.HandleError(Exception e)
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequestWithNoAssert(HttpContext context)
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.module_employees_enrolemp_aspx.ProcessRequest(HttpContext context) in c:\Users\diyos\AppData\Local\Temp\Temporary ASP.NET Files\vs\efbd427e\285e974\App_Web_btnt52o0.0.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+Source: System.Web
+TargetSite: Boolean HandleError(System.Exception)
+-----------------------------------------------------------
+
+Time: 16/10/2025 11:33:09 AM
+-----------------------------------------------------------
+Message: Value cannot be null.
+Parameter name: control
+StackTrace:    at System.Web.UI.Page.HandleError(Exception e)
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequestWithNoAssert(HttpContext context)
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.module_employees_enrolemp_aspx.ProcessRequest(HttpContext context) in c:\Users\diyos\AppData\Local\Temp\Temporary ASP.NET Files\vs\efbd427e\285e974\App_Web_kfek3mbv.1.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+Source: System.Web
+TargetSite: Boolean HandleError(System.Exception)
+-----------------------------------------------------------
+
+Time: 16/10/2025 11:40:24 AM
+-----------------------------------------------------------
+Message: Value cannot be null.
+Parameter name: control
+StackTrace:    at System.Web.UI.Page.HandleError(Exception e)
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequestWithNoAssert(HttpContext context)
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.module_employees_enrolemp_aspx.ProcessRequest(HttpContext context) in c:\Users\diyos\AppData\Local\Temp\Temporary ASP.NET Files\vs\efbd427e\285e974\App_Web_3apg4ecn.0.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+Source: System.Web
+TargetSite: Boolean HandleError(System.Exception)
+-----------------------------------------------------------
+
+Time: 16/10/2025 11:44:09 AM
+-----------------------------------------------------------
+Message: Value cannot be null.
+Parameter name: control
+StackTrace:    at System.Web.UI.Page.HandleError(Exception e)
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequestWithNoAssert(HttpContext context)
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.module_employees_enrolemp_aspx.ProcessRequest(HttpContext context) in c:\Users\diyos\AppData\Local\Temp\Temporary ASP.NET Files\vs\efbd427e\285e974\App_Web_3apg4ecn.0.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+Source: System.Web
+TargetSite: Boolean HandleError(System.Exception)
+-----------------------------------------------------------
+
+Time: 16/10/2025 11:45:51 AM
+-----------------------------------------------------------
+Message: Value cannot be null.
+Parameter name: control
+StackTrace:    at System.Web.UI.Page.HandleError(Exception e)
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequestWithNoAssert(HttpContext context)
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.module_employees_enrolemp_aspx.ProcessRequest(HttpContext context) in c:\Users\diyos\AppData\Local\Temp\Temporary ASP.NET Files\vs\efbd427e\285e974\App_Web_idxg4clt.0.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+Source: System.Web
+TargetSite: Boolean HandleError(System.Exception)
+-----------------------------------------------------------
+
+Time: 16/10/2025 11:47:56 AM
+-----------------------------------------------------------
+Message: Value cannot be null.
+Parameter name: control
+StackTrace:    at System.Web.UI.Page.HandleError(Exception e)
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequestWithNoAssert(HttpContext context)
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.module_employees_enrolemp_aspx.ProcessRequest(HttpContext context) in c:\Users\diyos\AppData\Local\Temp\Temporary ASP.NET Files\vs\efbd427e\285e974\App_Web_cugw1en2.0.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+Source: System.Web
+TargetSite: Boolean HandleError(System.Exception)
+-----------------------------------------------------------
+
+Time: 16/10/2025 11:51:03 AM
+-----------------------------------------------------------
+Message: Value cannot be null.
+Parameter name: control
+StackTrace:    at System.Web.UI.Page.HandleError(Exception e)
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequestWithNoAssert(HttpContext context)
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.module_employees_enrolemp_aspx.ProcessRequest(HttpContext context) in c:\Users\diyos\AppData\Local\Temp\Temporary ASP.NET Files\vs\efbd427e\285e974\App_Web_cugw1en2.0.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+Source: System.Web
+TargetSite: Boolean HandleError(System.Exception)
+-----------------------------------------------------------
+
+Time: 16/10/2025 11:51:08 AM
+-----------------------------------------------------------
+Message: Value cannot be null.
+Parameter name: control
+StackTrace:    at System.Web.UI.Page.HandleError(Exception e)
+   at System.Web.UI.Page.ProcessRequestMain(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest(Boolean includeStagesBeforeAsyncPoint, Boolean includeStagesAfterAsyncPoint)
+   at System.Web.UI.Page.ProcessRequest()
+   at System.Web.UI.Page.ProcessRequestWithNoAssert(HttpContext context)
+   at System.Web.UI.Page.ProcessRequest(HttpContext context)
+   at ASP.module_employees_enrolemp_aspx.ProcessRequest(HttpContext context) in c:\Users\diyos\AppData\Local\Temp\Temporary ASP.NET Files\vs\efbd427e\285e974\App_Web_cugw1en2.0.cs:line 0
+   at System.Web.HttpApplication.CallHandlerExecutionStep.System.Web.HttpApplication.IExecutionStep.Execute()
+   at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
+   at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
+Source: System.Web
+TargetSite: Boolean HandleError(System.Exception)
+-----------------------------------------------------------
+

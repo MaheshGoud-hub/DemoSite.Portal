@@ -366,6 +366,24 @@ namespace DemoSite.Portal
         protected global::AjaxControlToolkit.FilteredTextBoxExtender FilteredTextBoxExtender21;
 
         /// <summary>
+        /// rdbpocyes control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.RadioButton rdbpocyes;
+
+        /// <summary>
+        /// rdbpocno control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.RadioButton rdbpocno;
+
+        /// <summary>
         /// rdsc control.
         /// </summary>
         /// <remarks>
@@ -1005,6 +1023,24 @@ namespace DemoSite.Portal
         protected global::System.Web.UI.WebControls.Image AadharImg;
 
         /// <summary>
+        /// Aadharbackimga control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.HyperLink Aadharbackimga;
+
+        /// <summary>
+        /// Aadharbackimg control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Image Aadharbackimg;
+
+        /// <summary>
         /// FileUploadAadharImage control.
         /// </summary>
         /// <remarks>
@@ -1012,6 +1048,15 @@ namespace DemoSite.Portal
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.FileUpload FileUploadAadharImage;
+
+        /// <summary>
+        /// FileUploadAadarback control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.FileUpload FileUploadAadarback;
 
         /// <summary>
         /// ChkPanCard control.
@@ -1041,6 +1086,60 @@ namespace DemoSite.Portal
         protected global::System.Web.UI.WebControls.TextBox txtPanCardName;
 
         /// <summary>
+        /// panimage control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.HyperLink panimage;
+
+        /// <summary>
+        /// Imagepan control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Image Imagepan;
+
+        /// <summary>
+        /// FileUploadpan control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.FileUpload FileUploadpan;
+
+        /// <summary>
+        /// PancardBackImagea control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.HyperLink PancardBackImagea;
+
+        /// <summary>
+        /// pancardBackimageb control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Image pancardBackimageb;
+
+        /// <summary>
+        /// FileUploadBackPanimage control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.FileUpload FileUploadBackPanimage;
+
+        /// <summary>
         /// PnlBankDetails control.
         /// </summary>
         /// <remarks>
@@ -1066,6 +1165,33 @@ namespace DemoSite.Portal
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.TextBox txtBankAccNum;
+
+        /// <summary>
+        /// Bankpassimagea control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.HyperLink Bankpassimagea;
+
+        /// <summary>
+        /// BankpassImageb control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Image BankpassImageb;
+
+        /// <summary>
+        /// FileUploadBankpassImage control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.FileUpload FileUploadBankpassImage;
 
         /// <summary>
         /// txtIFSCcode control.
@@ -1122,31 +1248,31 @@ namespace DemoSite.Portal
         protected global::System.Web.UI.WebControls.Panel pnlimages;
 
         /// <summary>
-        /// Image1 control.
+        /// Image3 control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Image Image1;
+        protected global::System.Web.UI.WebControls.Image Image3;
 
         /// <summary>
-        /// FileUploadImage control.
+        /// FileUploadEmployeePhoto control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.FileUpload FileUploadImage;
+        protected global::System.Web.UI.WebControls.FileUpload FileUploadEmployeePhoto;
 
         /// <summary>
-        /// Image2 control.
+        /// Image4 control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.Image Image2;
+        protected global::System.Web.UI.WebControls.Image Image4;
 
         /// <summary>
         /// FileUploadSign control.

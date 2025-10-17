@@ -164,6 +164,66 @@ public class Autocompletion : System.Web.Services.WebService
 
 
     [WebMethod(EnableSession = true)]
+    public string GetTempEmpIDs()
+    {
+        AppConfiguration config = new AppConfiguration();
+
+        string SqlqryForEmpid = "select Max(right(empid,6)) as Empid From KYCVerfDetails where emptype='New' ";
+        System.Data.DataTable dtForEmpid = config.ExecuteAdaptorAsyncWithQueryParams(SqlqryForEmpid).Result;
+        int Empid = 1;
+
+        if (dtForEmpid.Rows.Count > 0)
+        {
+            if (String.IsNullOrEmpty(dtForEmpid.Rows[0]["Empid"].ToString()) == false)
+            {
+                Empid = int.Parse(dtForEmpid.Rows[0]["Empid"].ToString()) + 1;
+            }
+        }
+
+
+        return "TMP" + (Empid).ToString("000000");
+
+
+
+
+    }
+
+    [WebMethod(EnableSession = true)]
+    public List<string> GetKYCEmps(string term)
+    {
+        var EmpIDPrefix = string.Empty;
+        EmpIDPrefix = HttpContext.Current.Session["EmpIDPrefix"].ToString();
+
+        var BranchID = string.Empty;
+        BranchID = HttpContext.Current.Session["BranchID"].ToString();
+
+        List<string> EmpIds = new List<string>();
+        string cs = ConfigurationManager.ConnectionStrings["KLTSConnectionString"].ConnectionString;
+        SqlCommand cmd;
+        using (SqlConnection cn = new SqlConnection(cs))
+        {
+
+            cmd = new SqlCommand("Select  empid+'-'+oldempid+'-'+empfname as Empid from empdetails where  Branch in (" + BranchID + ") and (empid like '%" + term + "%' or oldempid like '%" + term + "%' or empfname like '%" + term + "%') and empid not like 'nya%' and empstatus=1  ", cn);
+
+
+            cmd.CommandType = CommandType.Text;
+            cmd.Parameters.AddWithValue("@term", term);
+            cmd.Parameters.AddWithValue("@EmpIDPrefix", EmpIDPrefix);
+            cn.Open();
+            SqlDataReader dr = cmd.ExecuteReader();
+            while (dr.Read())
+            {
+                EmpIds.Add(dr["empid"].ToString());
+            }
+
+            return EmpIds;
+        }
+
+
+    }
+
+
+    [WebMethod(EnableSession = true)]
     public List<string> GetFormEmpNames(string term)
     {
         var EmpIDPrefix = string.Empty;

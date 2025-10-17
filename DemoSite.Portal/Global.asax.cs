@@ -3,6 +3,7 @@ using DemoSite.Portal.DAL;
 using System.Web.Routing;
 using System.Text;
 using System.IO;
+using System.Net;
 
 namespace DemoSite.Portal
 {
@@ -14,6 +15,7 @@ namespace DemoSite.Portal
         protected void Application_Start(object sender, EventArgs e)
         {
             //RegisterRoutes(RouteTable.Routes);
+            ServicePointManager.SecurityProtocol = SecurityProtocolType.Tls12;
         }
 
         private void RegisterRoutes(RouteCollection routes)

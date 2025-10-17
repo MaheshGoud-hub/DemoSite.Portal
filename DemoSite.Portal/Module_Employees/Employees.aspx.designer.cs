@@ -7,10 +7,13 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-namespace DemoSite.Portal {
-    
-    public partial class Employees {
-        
+namespace DemoSite.Portal
+{
+
+
+    public partial class Employees
+    {
+
         /// <summary>
         /// lblMsg control.
         /// </summary>
@@ -19,7 +22,7 @@ namespace DemoSite.Portal {
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.Label lblMsg;
-        
+
         /// <summary>
         /// lblSuc control.
         /// </summary>
@@ -28,7 +31,7 @@ namespace DemoSite.Portal {
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.Label lblSuc;
-        
+
         /// <summary>
         /// ddlSelect control.
         /// </summary>
@@ -37,7 +40,7 @@ namespace DemoSite.Portal {
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.DropDownList ddlSelect;
-        
+
         /// <summary>
         /// txtsearch control.
         /// </summary>
@@ -46,7 +49,7 @@ namespace DemoSite.Portal {
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.TextBox txtsearch;
-        
+
         /// <summary>
         /// btnSearch control.
         /// </summary>
@@ -55,7 +58,25 @@ namespace DemoSite.Portal {
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.Button btnSearch;
-        
+
+        /// <summary>
+        /// pageredirectid control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.HtmlControls.HtmlAnchor pageredirectid;
+
+        /// <summary>
+        /// AndroidEmployeeLink control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.HtmlControls.HtmlAnchor AndroidEmployeeLink;
+
         /// <summary>
         /// ApproveEmployeeLink control.
         /// </summary>
@@ -64,7 +85,7 @@ namespace DemoSite.Portal {
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.HtmlControls.HtmlAnchor ApproveEmployeeLink;
-        
+
         /// <summary>
         /// gvemployee control.
         /// </summary>
@@ -73,7 +94,7 @@ namespace DemoSite.Portal {
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.GridView gvemployee;
-        
+
         /// <summary>
         /// lblresult control.
         /// </summary>
